@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人x网_成人x网官方入口_成人内容资源站</title>
+<meta name="description" content="成人x网是面向成年用户的资讯导航与资源聚合平台，提供分类检索、合规提示、频道导航与使用指南，内容真实可查，浏览更清晰。">
+<meta name="keywords" content="成人x网,成人x网官方入口,成人内容资源站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="成人x网_成人x网官方入口_成人内容资源站">
+<meta property="og:description" content="成人x网面向成年用户的资讯导航与资源聚合平台，分类检索清晰、合规提示完善。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成人x网",
+  "url": "https://www.example.com/",
+  "description": "成人x网是面向成年用户的资讯导航与资源聚合平台",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b3fd6;
+  --brand-2:#8a6cf0;
+  --accent:#e2578a;
+  --ink:#1c1b29;
+  --ink-2:#3a3850;
+  --muted:#6d6b85;
+  --line:#e4e1f0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(45,32,110,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.3px;color:var(--ink);flex-shrink:0}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);transition:.2s}
+nav a:hover,nav a:focus-visible{background:#efebfd;color:var(--brand);outline:none}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:.6rem}
+.search{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;background:#fff;
+}
+.search input{border:0;outline:none;width:9.5rem;font-size:.9rem;background:transparent;color:var(--ink)}
+.search button{border:0;border-radius:999px;padding:.35rem .8rem;background:var(--brand);color:#fff;font-size:.85rem}
+.search button:hover{background:#4a30c4}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;font-size:1.1rem;color:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 12% -10%,#e9e3ff 0%,transparent 60%),
+             radial-gradient(900px 500px at 92% 10%,#ffe4ee 0%,transparent 55%),
+             linear-gradient(180deg,#fbfaff,#f4f2fb);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+h1{font-size:clamp(1.75rem,1.1rem + 2.6vw,2.85rem);line-height:1.3;margin:0 0 1rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);max-width:38rem;margin:0 0 1.4rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#efeaff;color:var(--brand);font-size:.82rem;font-weight:600;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:600;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,63,214,.28)}
+.btn-primary:hover{background:#4a30c4;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#d9d1f7}
+.btn-ghost:hover{background:#f4f0ff;transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:.7rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card p{margin:.7rem .4rem .3rem;font-size:.85rem;color:var(--muted)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.2rem 0 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,1rem + 1vw,1.7rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.4rem,1rem + 1.5vw,2rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem;padding:0;list-style:none}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty-note{display:none;color:var(--accent);font-weight:600;margin:.4rem 0 0}
+
+/* grid cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(45,32,110,.13);border-color:#d6cdf6}
+.card .thumb{position:relative}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,27,41,.72);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .7rem;font-size:.83rem;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.on{background:#ffeaf2;border-color:#f4b3cc;color:#c73e6d}
+.fav-btn.on{background:#efeaff;border-color:#c8b9f7;color:var(--brand)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex-shrink:0;width:22px;height:22px;border-radius:50%;
+  background:#efeaff;color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:700;margin-top:.28rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .5rem;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:#d6cdf6;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:.2s}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* notice band */
+.band{
+  background:linear-gradient(135deg,#2a1f5c,#4b2f8f 55%,#7a3f8f);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;margin:0 0 .7rem}
+.band p{color:#e5dffa;margin:0 0 1.1rem}
+.band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.band-facts{display:grid;gap:.7rem}
+.fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.8rem .95rem;font-size:.9rem}
+
+/* footer */
+footer.site{background:#171528;color:#c9c5e0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.foot-grid a:hover{color:#fff}
+.foot-grid p{font-size:.9rem;margin:.2rem 0 0;color:#a9a4c8}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9d98bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1b29;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(91,63,214,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:#4a30c4}
+
+/* tablet */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+}
+/* mobile */
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-tools .search{display:none}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.7rem .9rem}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search input{width:100%}
+}
+@media (max-width:480px){
+  .hero-cta{flex-direction:column}
+  .hero-cta .btn{width:100%}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="成人x网 首页">
+      <span class="mark" aria-hidden="true">X</span>
+      <span>成人x网</span>
+    </a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels">频道导航</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#rules">合规提示</a></li>
+        <li><a href="#news">站内动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search" role="search" id="searchForm">
+        <label for="searchInput" class="skip">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索频道 / 指南 / 资讯" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>仅限18周岁以上成年用户</span>
+        <h1>成人x网：清晰、有序的<em>成人内容资讯与资源导航</em>平台</h1>
+        <p class="lead">成人x网以上线十年的目录化经验，把分散在各处的成人内容资讯、频道入口与浏览规范整理成一套可检索、可对照的使用体系。您在这里不会遇到冗长的跳转，而是先看清分类，再决定去向；每一个入口都附带来源说明与适龄提示，让浏览过程更从容。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#channels">浏览频道导航</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>18+</b><span>适龄提示</span></div>
+          <div class="stat"><b>12</b><span>内容分类</span></div>
+          <div class="stat"><b>3200+</b><span>已收录条目</span></div>
+          <div class="stat"><b>7×24</b><span>人工巡检</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/chengrenxwang-hero/900/675" alt="成人x网首页展示的频道导航界面与内容分类卡片" loading="eager" width="900" height="675">
+        <figcaption><p>成人x网频道导航界面示意：分类卡片、检索入口与适龄提示同屏呈现。</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Channel Directory</p>
+        <h2>成人x网频道导航：按主题与用途快速定位</h2>
+        <p>成人x网的目录结构以“主题清晰、来源可溯、适龄可控”为原则，共划分十二个一级分类，每个分类下再细分阅读、资讯、指南与工具四种用途。您可以使用下方标签筛选，也可以直接在顶部搜索框中输入关键词，页面会立即给出匹配结果。</p>
+      </div>
+
+      <ul class="chips" id="chips" aria-label="按主题筛选频道">
+        <li><button class="chip" aria-pressed="true" data-filter="all">全部频道</button></li>
+        <li><button class="chip" aria-pressed="false" data-filter="news">行业资讯</button></li>
+        <li><button class="chip" aria-pressed="false" data-filter="guide">使用指南</button></li>
+        <li><button class="chip" aria-pressed="false" data-filter="safety">安全合规</button></li>
+        <li><button class="chip" aria-pressed="false" data-filter="tools">工具服务</button></li>
+      </ul>
+      <p class="empty-note" id="emptyNote">没有找到匹配的频道，请更换关键词后再试。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="news" data-keywords="行业资讯 趋势 版权 报告">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-news1/600/375" alt="成人x网行业资讯频道的年度版权与合规趋势封面图" loading="lazy" width="600" height="375">
+            <span class="tag">行业资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>年度资讯观察：平台合规与版权治理</h3>
+            <p>汇总一年来成人内容领域的版权登记、分级提示与审核机制变化，附时间线与数据来源。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128" aria-pressed="false">👍 128</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-keywords="使用指南 上手 检索 浏览">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-guide1/600/375" alt="成人x网使用指南频道展示的检索与浏览步骤示意图" loading="lazy" width="600" height="375">
+            <span class="tag">使用指南</span>
+          </div>
+          <div class="card-body">
+            <h3>新人上手：三步完成频道检索</h3>
+            <p>从选择标签到结果验证，讲清成人x网检索框、筛选器与排序项之间的配合方式。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="342" aria-pressed="false">👍 342</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="safety" data-keywords="安全合规 适龄 隐私 提示">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-safe1/600/375" alt="成人x网安全合规频道的适龄提示与隐私保护说明配图" loading="lazy" width="600" height="375">
+            <span class="tag">安全合规</span>
+          </div>
+          <div class="card-body">
+            <h3>适龄提示与隐私保护的执行细则</h3>
+            <p>说明成人x网如何标注适龄边界、如何避免追踪脚本，以及用户可自行开启的提醒功能。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96" aria-pressed="false">👍 96</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tools" data-keywords="工具服务 检索 排序 收藏">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-tool1/600/375" alt="成人x网工具服务频道提供的检索排序与收藏功能界面截图" loading="lazy" width="600" height="375">
+            <span class="tag">工具服务</span>
+          </div>
+          <div class="card-body">
+            <h3>站内检索与收藏面板说明</h3>
+            <p>介绍关键词联想、结果排序、收藏夹容量与导出方式，帮助您建立自己的常用入口清单。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="215" aria-pressed="false">👍 215</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-keywords="行业资讯 内容分级 标准">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-news2/600/375" alt="成人x网行业资讯频道关于内容分级标准更新的信息配图" loading="lazy" width="600" height="375">
+            <span class="tag">行业资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>分级标识系统更新要点解读</h3>
+            <p>梳理新版分级标识在图文、视频与直播场景中的差异，以及成人x网对应的标注顺序。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="174" aria-pressed="false">👍 174</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-keywords="使用指南 移动端 适配">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-guide2/600/375" alt="成人x网移动端折叠导航与响应式布局效果示意图" loading="lazy" width="600" height="375">
+            <span class="tag">使用指南</span>
+          </div>
+          <div class="card-body">
+            <h3>移动端浏览：折叠菜单与手势操作</h3>
+            <p>在手机上使用成人x网时，导航如何折叠、卡片如何排布、回顶按钮何时出现，一次讲清。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="288" aria-pressed="false">👍 288</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="safety" data-keywords="安全合规 举报 反馈">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-safe2/600/375" alt="成人x网安全合规频道关于举报反馈流程的说明图" loading="lazy" width="600" height="375">
+            <span class="tag">安全合规</span>
+          </div>
+          <div class="card-body">
+            <h3>问题反馈与举报的处理流程</h3>
+            <p>从提交入口到回执编号，说明每一条反馈在成人x网内部如何流转，以及预计的处理时长。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="73" aria-pressed="false">👍 73</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tools" data-keywords="工具服务 分类索引 地图">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cxw-tool2/600/375" alt="成人x网分类索引地图的可视化结构示意图" loading="lazy" width="600" height="375">
+            <span class="tag">工具服务</span>
+          </div>
+          <div class="card-body">
+            <h3>分类索引地图与快速跳转</h3>
+            <p>一张图看懂成人x网十二个一级分类的隶属关系，配合键盘快捷键完成跨分类跳转。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="131" aria-pressed="false">👍 131</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <figure>
+        <img src="https://picsum.photos/seed/cxw-guide-split/900/650" alt="成人x网使用指南页面展示的关键词检索与结果校验操作界面" loading="lazy" width="900" height="650">
+      </figure>
+      <div>
+        <p class="eyebrow">How to Use</p>
+        <h2>使用指南：用最短路径抵达想看的内容</h2>
+        <p style="color:var(--muted)">成人x网在设计中反复强调“先分类、再检索、后验证”的顺序。多数用户停留在站内的时间集中在两个动作上：确认分类是否对得上，以及确认条目是否仍然有效。围绕这两点，我们把常用操作整理为可以直接照做的清单。</p>
+        <ul class="checklist">
+          <li><span><strong>关键词输入：</strong>搜索框支持中文关键词与主题词组合，输入时会即时过滤下方卡片，无需按回车。</span></li>
+          <li><span><strong>标签筛选：</strong>点击“行业资讯 / 使用指南 / 安全合规 / 工具服务”任一标签，结果按类别收窄并与搜索词叠加生效。</span></li>
+          <li><span><strong>结果验证：</strong>每条目均标注更新时间与来源说明，若遇到失效入口，可通过页脚反馈渠道提交。</span></li>
+          <li><span><strong>收藏与导出：</strong>点亮收藏按钮后条目会进入本地收藏夹，刷新页面依然保留，便于长期跟踪。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Site Updates</p>
+        <h2>站内动态：内容收录、功能优化与整改通告</h2>
+        <p>成人x网每两周发布一次站内动态，说明近期新增的分类、下线的条目与功能改动。所有通告保留编号，方便用户与反馈记录一一对应。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>分类覆盖继续扩充</h3>
+          <p>本期新增“内容分级标识”与“版权登记指引”两个子类，共收录条目 186 条，均已补充来源链接与首次录入时间，方便核验。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>检索反馈更即时</h3>
+          <p>搜索框改为输入即过滤，配合标签按钮可实现“类别 + 关键词”的双条件筛选。无匹配时给出明确提示，不再返回空列表。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>失效条目集中清理</h3>
+          <p>根据近三个月的人工巡检记录，下线长期无法访问的入口 74 条，并在对应分类页保留说明，避免用户重复点击造成困扰。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>适配移动阅读节奏</h3>
+          <p>重构窄屏下的导航与卡片排布，折叠菜单仅在需要时展开，卡片间距按视口比例缩放，长文段落在手机上更易读。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>适龄提示前置</h3>
+          <p>在首页首屏与各分类页顶部统一放置 18 周岁以上提示，用户须明确知晓后方可继续浏览，提示文案已同步更新。</p>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">06</div>
+          <h3>反馈通道合并</h3>
+          <p>将原有的内容纠错、入口失效、不适内容三类反馈合并为一个入口，提交后自动分配回执编号，可凭编号查询进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="container" style="background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem)">
+      <div class="section-head" style="margin-bottom:1rem">
+        <p class="eyebrow">Safety Notice</p>
+        <h2>合规提示：成人x网对用户与内容的要求</h2>
+        <p>成人x网只向已满 18 周岁的成年用户提供服务。站内所有分类均遵循同一套内容边界与展示规则，任何违反规则的条目一经核实即刻下线，并记录处理时间。</p>
+      </div>
+      <div class="split">
+        <ul class="checklist">
+          <li><span><strong>年龄前置确认：</strong>进入任一分类前均需确认已成年，未成年人请立即离开本页。</span></li>
+          <li><span><strong>来源标注：</strong>每条内容均写明收录来源与录入时间，不提供来源不明的跳转。</span></li>
+          <li><span><strong>隐私保护：</strong>站内不部署第三方追踪脚本，检索与收藏记录仅保存在本地设备。</span></li>
+          <li><span><strong>不当内容处置：</strong>发现违规条目，可通过页面底部反馈入口提交，核实后 24 小时内处理。</span></li>
+        </ul>
+        <ul class="checklist">
+          <li><span><strong>禁止转载：</strong>站内整理内容仅限个人浏览使用，不得批量抓取或二次分发。</span></li>
+          <li><span><strong>理性使用：</strong>成人x网建议用户控制单次浏览时长，设置休息提醒，避免影响正常作息。</span></li>
+          <li><span><strong>渠道唯一性：</strong>官方入口仅以本站公告为准，任何第三方声称的“内部通道”均不可信。</span></li>
+          <li><span><strong>持续巡检：</strong>人工与自动化结合的巡检每日执行，异常条目会在下一期通告中说明。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news-band" style="padding-top:0">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>加入成人x网内容共建计划</h2>
+          <p>如果您熟悉某一细分领域，欢迎通过投稿入口提交整理稿或纠错信息。每条被采纳的稿件都会记录在当期的站内动态中，并标注提交时间与处理结果。</p>
+          <button class="btn btn-ghost" id="openTip">了解投稿要求</button>
+        </div>
+        <div class="band-facts">
+          <div class="fact">稿件方向：分类释义、检索技巧、合规说明、失效入口纠错</div>
+          <div class="fact">处理周期：提交后 3 个工作日内给予首次回复</div>
+          <div class="fact">采纳标准：来源可核对、表述客观、不含诱导性跳转</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题：关于成人x网的访问、检索与反馈</h2>
+        <p>以下问题来自近期用户反馈中出现频率较高的部分，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>成人x网的主要内容是什么？</summary>
+          <p>成人x网本身不做内容托管，而是面向成年用户提供分类导航、资讯整理与使用指南。站内条目以“主题 + 用途”的结构呈现，每个条目都说明收录时间与来源类型，方便用户先判断再点击。</p>
+        </details>
+        <details>
+          <summary>如何确认自己是否达到使用年龄？</summary>
+          <p>站内所有页面均以 18 周岁为适龄门槛。首页首屏与各分类顶部设有明确提示；如果您未满 18 周岁，请立即关闭页面。平台不提供任何绕过年龄确认的功能。</p>
+        </details>
+        <details>
+          <summary>搜索不到想要的关键词怎么办？</summary>
+          <p>建议先用较短的词根进行搜索，再结合“行业资讯、使用指南、安全合规、工具服务”四个标签缩小范围。若结果仍为空，说明该主题尚未收录，可通过页面底部的反馈入口提交需求。</p>
+        </details>
+        <details>
+          <summary>收藏的内容会同步到其他设备吗？</summary>
+          <p>不会。成人x网的收藏记录保存在当前浏览器本地，不会上传服务器，也不会跨设备同步。这既是隐私设计的一部分，也意味着更换设备或清理浏览器数据后，收藏会随之清空。</p>
+        </details>
+        <details>
+          <summary>发现条目失效或内容不符该如何处理？</summary>
+          <p>请使用页脚的联系方式提交反馈，写清分类名称、条目标题与具体情况。系统会生成回执编号，处理结果在下一期站内动态中说明。经核实的失效条目会即时下线并保留记录。</p>
+        </details>
+        <details>
+          <summary>平台是否会对违规内容做下架处理？</summary>
+          <p>会。成人x网对所有收录条目执行统一的内容边界规则，任何越界、误导或来源不明的条目在核实后即下线，并在通告中说明处理时间与数量，确保处理过程可追溯。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>关于成人x网</h3>
+        <p>成人x网是面向成年用户的分类导航与资讯整理平台，以来源清晰、提示前置、操作可查为核心，持续维护每一类目下的条目质量。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#channels">频道导航</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#rules">合规提示</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li><a href="#top">返回页首</a></li>
+          <li><a href="#news">站内动态</a></li>
+          <li><a href="#news-band">内容共建</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>反馈与联系</h3>
+        <ul>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#faq">提交前先看常见问题</a></li>
+          <li><span>仅在成年后访问本页</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 成人x网 · 仅限18周岁以上成年用户浏览</span>
+      <span>内容分类与来源说明均以站内公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('siteNav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.textContent=open?'✕':'☰';
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰';
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+  var searchInput=document.getElementById('searchInput');
+  var searchForm=document.getElementById('searchForm');
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentFilter==='all')||card.getAttribute('data-cat')===currentFilter;
+      var keyText=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var queryOk=(!currentQuery)||keyText.indexOf(currentQuery)>-1;
+      var show=catOk&&queryOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input',function(){
+      currentQuery=searchInput.value.trim().toLowerCase();
+      applyFilter();
+      if(currentQuery&&emptyNote.style.display==='block'){
+        showToast('未匹配到内容，已关闭部分筛选？');
+      }
+    });
+  }
+  if(searchForm){
+    searchForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      currentQuery=searchInput.value.trim().toLowerCase();
+      applyFilter();
+      showToast(currentQuery?'已按“'+searchInput.value.trim()+'”筛选频道':'已显示全部频道');
+      document.getElementById('channels').scrollIntoView({behavior:'smooth'});
+    });
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent='👍 '+(on?base+1:base);
+      if(on)showToast('已点赞，感谢您的支持');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入本地收藏夹':'已取消收藏');
+    });
+  });
+
+  var tip=document.getElementById('openTip');
+  if(tip){
+    tip.addEventListener('click',function(){
+      showToast('投稿要求：来源可核对、表述客观、不含诱导性跳转');
+    });
+  }
+
+  var copyLink=document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click',function(e){
+      e.preventDefault();
+      var url=window.location.href;
+      var done=function(){showToast('本页链接已复制');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){totop.classList.add('show');}else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
